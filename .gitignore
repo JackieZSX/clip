@@ -1,0 +1,9 @@
+*.pth
+*.jpg
+mnist/*
+mnist_jpg/*
+__pycache__/*
+*.pyc
+*.xml
+*.iml
+*pkl

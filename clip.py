@@ -27,8 +27,6 @@ def load(device: Union[str, torch.device] = "cuda" if torch.cuda.is_available() 
     return model, _transform(model.visual.input_resolution)
 
 
-
-
 # 全局vocab变量
 _vocab = None
 
@@ -83,7 +81,6 @@ class CustomDataset(Dataset):
             print("未指定图像转换，使用默认转换")
             image = ToTensor()(image)
         return image, text
-
 
 
 def create_dataloader(image_paths, tokens, transform, batch_size=32, shuffle=True):
